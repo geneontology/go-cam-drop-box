@@ -160,3 +160,32 @@ Removed from `models/` here by this batch's removal PR. Later removal from produ
 | `gomodel:6ab067da00016799` | #112 | `gomodel:6ab067da00016799` | review | G-CSF regulates common myeloid cell proliferation (Mouse) |
 
 Removed from `models/` here by this batch's removal PR. Later removal from production, if ever, is an exact-path `git rm` in `noctua-models` (the flush rewrote the files, so a revert of the port commit conflicts).
+
+## Batch 2026-12-03 (noctua outage, noctua#1154)
+
+20 model(s), submitted as id-matched YAML + Turtle pairs (contract of 2026-09-24) and staged from this repo at `5ce3367a9f59`. The Turtle files were copied into `noctua-models` unchanged (comment and state as set on noctua-dev by the curator), as one commit (`f1e2b99c`), then re-serialised by the outage's journal flush (`fbdf29a2`). Ids were not re-minted.
+
+| drop-box id | drop-box PR | noctua-models id | modelstate | title |
+|---|---|---|---|---|
+| `gomodel:6ab067da00007169` | #134 | `gomodel:6ab067da00007169` | development | UTS2B inhibits GLP-1 secretion via SSTR5 in small intestine (Human) |
+| `gomodel:6ab067da00007403` | #136 | `gomodel:6ab067da00007403` | development | Oxyntomodulin signaling in energy expenditure (Human) |
+| `gomodel:6ab067da00008297` | #122 | `gomodel:6ab067da00008297` | development | Negative regulation of appetite by OXM-GLP1R (Human) |
+| `gomodel:6ab067da00012590` | #116 | `gomodel:6ab067da00012590` | development | Cav1.4-dependent glutamate release at the rod photoreceptor ribbon synapse_Visual Perception (Human) |
+| `gomodel:6ab067da00012618` | #117 | `gomodel:6ab067da00012618` | development | Cav1.4-dependent glutamate release at the cone photoreceptor ribbon synapse_Visual Perception (Human) |
+| `gomodel:6ab067da00014277` | #131 | `gomodel:6ab067da00014277` | development | Negative regulation of eating behavior by GLP-1 (Human) |
+| `gomodel:6ab067da00014917` | #121 | `gomodel:6ab067da00014917` | development | Osteocalcin-GPR158-Gq signaling via BDNF in cognition (Human) |
+| `gomodel:6ab067da00015029` | #124 | `gomodel:6ab067da00015029` | development | Leydig cell testosterone synthesis via osteocalcin-Gprc6a (Mouse) |
+| `gomodel:6ab067da00015179` | #125 | `gomodel:6ab067da00015179` | development | Leydig cell testosterone synthesis via osteocalcin-GPRC6A (Human) |
+| `gomodel:6ab067da00015329` | #128 | `gomodel:6ab067da00015329` | development | Vitamin D3-induced osteocalcin biosynthesis in osteoblasts (Human) |
+| `gomodel:6ab067da00017351` | #126 | `gomodel:6ab067da00017351` | development | vitamin D3 biosynthesis regulated by PTH-SIK-CRTC2 (Mouse) |
+| `gomodel:6ab067da00017468` | #127 | `gomodel:6ab067da00017468` | development | vitamin D3 biosynthesis regulated by PTH-SIK-CRTC2 (Human) |
+| `gomodel:6b01078700000158` | #123 | `gomodel:6b01078700000158` | production | Dense core granule exocytosis for insulin secretion (Human) |
+| `gomodel:6b01078700000212` | #132 | `gomodel:6b01078700000212` | development | Glucose-induced insulin secretion via SIK2-p35-PJA2 (Mouse) |
+| `gomodel:6b01078700000272` | #133 | `gomodel:6b01078700000272` | development | Glucose-induced insulin secretion via SIK2-p35-PJA2 (Human) |
+| `gomodel:6b01078700000364` | #119 | `gomodel:6b01078700000364` | development | HRD1 ubiquitinates METTL14 for degradation, limiting m6A-mediated decay of DDIT3/CHOP mRNA (Human). |
+| `gomodel:6b01078700000430` | #120 | `gomodel:6b01078700000430` | development | CERS2 glucosylceramide synthesis (Human) |
+| `gomodel:6b01078700000582` | #129 | `gomodel:6b01078700000582` | development | Osteoblast differentiation via osteocrin-NPR3-CNP (Mouse) |
+| `gomodel:6b01078700000652` | #130 | `gomodel:6b01078700000652` | development | Osteoblast differentiation via osteocrin-NPR3-CNP (Human) |
+| `gomodel:6b109adb00000001` | #135 | `gomodel:6b109adb00000001` | development | Aldosterone-stimulated sodium reabsorption in kidney collecting duct principal cell (Human) |
+
+Removed from `models/` here by this batch's removal PR. Later removal from production, if ever, is an exact-path `git rm` in `noctua-models` (the flush rewrote the files, so a revert of the port commit conflicts).
