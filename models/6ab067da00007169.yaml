@@ -1,0 +1,497 @@
+id: gomodel:6ab067da00007169
+title: UTS2B inhibits GLP-1 secretion via SSTR5 in small intestine (Human)
+taxon: NCBITaxon:9606
+status: development
+date_modified: '2026-12-01'
+activities:
+- id: gomodel:6ab067da00007169/6ab067da00007172
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:894282
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-10-19'
+        provided_by:
+        - https://www.uniprot.org
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-10-12'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:P35346
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0008528
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:894282
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-10-19'
+        provided_by:
+        - https://www.uniprot.org
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-10-12'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005886
+    part_of:
+      type: CellTypeAssociation
+      evidence:
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - MGI:MGI:894282
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-4699-4907
+          date: '2026-10-19'
+          provided_by:
+          - https://www.uniprot.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-10-16'
+        provided_by:
+        - https://www.uniprot.org
+      term: CL:0002279
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:894282
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-10-19'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-10-16'
+      provided_by:
+      - https://www.uniprot.org
+    term: GO:0007193
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - MGI:MGI:894282
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-4699-4907
+          date: '2026-10-19'
+          provided_by:
+          - https://www.uniprot.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-10-19'
+        provided_by:
+        - https://www.uniprot.org
+      term: GO:0090278
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:894282
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-11-20'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-11-09'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002233
+    molecule: gomodel:6ab067da00007169/6ab067da00014262
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:894282
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-11-09'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-11-09'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6ab067da00007169/6ab067da00014264
+- id: gomodel:6ab067da00007169/6ab067da00007170
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:2677064
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-10-19'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-10-19'
+      provided_by:
+      - http://geneontology.org
+      - https://www.uniprot.org
+    term: UniProtKB:Q765I0
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0005179
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:2677064
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-10-19'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-10-19'
+      provided_by:
+      - http://geneontology.org
+      - https://www.uniprot.org
+    term: GO:0005576
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:2677064
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-10-19'
+        provided_by:
+        - http://geneontology.org
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-10-12'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0090278
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:2677064
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-10-19'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-10-16'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002233
+    molecule: gomodel:6ab067da00007169/6ab067da00008256
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:2677064
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-12-01'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-12-01'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6ab067da00007169/6ab067da00007172
+- id: gomodel:6ab067da00007169/6ab067da00014264
+  enabled_by:
+    type: EnabledByProteinComplexAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:894282
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-11-20'
+        provided_by:
+        - http://geneontology.org
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-11-09'
+      provided_by:
+      - https://www.uniprot.org
+    term: GO:0005834
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0003925
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:894282
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-11-20'
+        provided_by:
+        - http://geneontology.org
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-11-09'
+      provided_by:
+      - https://www.uniprot.org
+    term: GO:0009898
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:894282
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-11-20'
+        provided_by:
+        - http://geneontology.org
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-11-09'
+      provided_by:
+      - https://www.uniprot.org
+    term: GO:0007193
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - MGI:MGI:894282
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-4699-4907
+          date: '2026-11-20'
+          provided_by:
+          - http://geneontology.org
+          - https://www.uniprot.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-11-09'
+        provided_by:
+        - https://www.uniprot.org
+      term: GO:0090278
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:894282
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-11-20'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-11-20'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002305
+    downstream_activity: gomodel:6ab067da00007169/6ab067da00007524
+- id: gomodel:6ab067da00007169/6ab067da00007524
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:2890903
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-11-20'
+        provided_by:
+        - https://www.uniprot.org
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-10-13'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:P01275-PRO_0000011260
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0005179
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:95674
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-11-20'
+        provided_by:
+        - http://geneontology.org
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-10-13'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005576
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:95674
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-4699-4907
+        date: '2026-10-19'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-4699-4907
+      date: '2026-10-16'
+      provided_by:
+      - https://www.uniprot.org
+    term: GO:0042593
+molecules:
+- id: gomodel:6ab067da00007169/6ab067da00008256
+  term: UniProtKB:P35346
+- id: gomodel:6ab067da00007169/6ab067da00014262
+  term: GO:0005834
+objects:
+- id: GO:0005179
+  label: hormone activity
+  type: gocam:Object
+- id: UniProtKB:Q765I0
+  label: UTS2B Hsap
+  type: gocam:Object
+- id: GO:0008528
+  label: G protein-coupled peptide receptor activity
+  type: gocam:Object
+- id: UniProtKB:P35346
+  label: SSTR5 Hsap
+  type: gocam:Object
+- id: GO:0005576
+  label: extracellular region
+  type: gocam:Object
+- id: GO:0005886
+  label: plasma membrane
+  type: gocam:Object
+- id: GO:0090278
+  label: negative regulation of peptide hormone secretion
+  type: gocam:Object
+- id: ECO:0000250
+  label: sequence similarity evidence used in manual assertion
+  type: gocam:Object
+- id: UniProtKB:P01275-PRO_0000011260
+  label: GCG-GLP-17-36 Hsap
+  type: gocam:Object
+- id: ECO:0000314
+  label: direct assay evidence used in manual assertion
+  type: gocam:Object
+- id: GO:0042593
+  label: glucose homeostasis
+  type: gocam:Object
+- id: GO:0007193
+  label: adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway
+  type: gocam:Object
+- id: CL:0002279
+  label: type L enteroendocrine cell
+  type: gocam:Object
+- id: GO:0005834
+  label: heterotrimeric G-protein complex
+  type: gocam:Object
+- id: GO:0003925
+  label: G protein activity
+  type: gocam:Object
+- id: GO:0009898
+  label: cytoplasmic side of plasma membrane
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0002-4699-4907
+  date: '2026-12-01'
+  provided_by:
+  - http://geneontology.org
+  - https://www.uniprot.org
