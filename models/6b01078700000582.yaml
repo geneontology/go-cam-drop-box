@@ -1,0 +1,569 @@
+id: gomodel:6b01078700000582
+title: Osteoblast differentiation via osteocrin-NPR3-CNP (Mouse)
+taxon: NCBITaxon:10090
+status: development
+date_modified: '2026-11-26'
+comments:
+- 'Curated with GO AI HUB. Mouse periosteal osteoblast lineage: FoxO1 (active under
+  mechanical unloading) represses Ostn; secreted OSTN binds NPR3 on periosteal preosteoblasts,
+  blocking NPR3 sequestration/clearance of CNP, so CNP activates NPR2 guanylate cyclase
+  (cGMP) and promotes osteoblast differentiation. Main source PMID:34260913 (Watanabe-Takano
+  2021, full text). Also PMID:14523025 (full text; OSTN secretion). PMID:10377427
+  (Npr3 KO) and PMID:14514678 (CNP/GC-B) curated from abstract + existing MGI annotations.
+  NPR3 ''has input'' CNP rests on Npr3 knockdown (Fig 5K,L) + literature, not a direct
+  CNP binding assay in this paper. Moffatt 2007 (PMID:17951249, OSTN-NPR3 Kd, no GC-A/GC-B
+  binding) not cited: full text not read. Thomas 2003 reported inhibition of mineralization
+  by OSTN-conditioned media in rat calvarial cultures; not modeled (curator chose
+  Watanabe-Takano framing). Downstream of cGMP (PKG2) not modeled.'
+activities:
+- id: gomodel:6b01078700000582/6b01078700000607
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:14514678
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: MGI:MGI:97372
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0004383
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:P20594
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005886
+    part_of:
+      type: CellTypeAssociation
+      evidence:
+      - term: ECO:0000314
+        reference: PMID:34260913
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0001-7646-0052
+          date: '2026-11-26'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+      term: CL:0007010
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:14514678
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0007168
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000314
+        reference: PMID:34260913
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0001-7646-0052
+          date: '2026-11-26'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+      term: GO:0045669
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:14514678
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    - term: ECO:0000314
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002234
+    molecule: gomodel:6b01078700000582/6b01078700000609
+- id: gomodel:6b01078700000582/6b01078700000602
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:14514678
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    - term: ECO:0000314
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: MGI:MGI:97369
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0005179
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:P23582
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005576
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    - term: ECO:0000316
+      reference: PMID:34260913
+      with_objects:
+      - MGI:MGI:2677164
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0045669
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:14514678
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6b01078700000582/6b01078700000604
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:14514678
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6b01078700000582/6b01078700000607
+- id: gomodel:6b01078700000582/6b01078700000596
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:10377427
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    - term: ECO:0000315
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: MGI:MGI:97373
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0140311
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:P17342
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005886
+    part_of:
+      type: CellTypeAssociation
+      evidence:
+      - term: ECO:0000314
+        reference: PMID:34260913
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0001-7646-0052
+          date: '2026-11-26'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+      term: CL:0007010
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0045668
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6b01078700000582/6b01078700000598
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002630
+    downstream_activity: gomodel:6b01078700000582/6b01078700000602
+- id: gomodel:6b01078700000582/6b01078700000590
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: MGI:MGI:2677164
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0048019
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:14523025
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005576
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    - term: ECO:0000315
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0045669
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6b01078700000582/6b01078700000592
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:34260913
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    - term: ECO:0000316
+      reference: PMID:34260913
+      with_objects:
+      - MGI:MGI:97373
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-11-26'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7646-0052
+      date: '2026-11-26'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002630
+    downstream_activity: gomodel:6b01078700000582/6b01078700000596
+molecules:
+- id: gomodel:6b01078700000582/6b01078700000598
+  term: MGI:MGI:97369
+- id: gomodel:6b01078700000582/6b01078700000609
+  term: CHEBI:16356
+- id: gomodel:6b01078700000582/6b01078700000604
+  term: MGI:MGI:97372
+- id: gomodel:6b01078700000582/6b01078700000592
+  term: MGI:MGI:97373
+objects:
+- id: GO:0048019
+  label: receptor antagonist activity
+  type: gocam:Object
+- id: MGI:MGI:2677164
+  label: Ostn Mmus
+  type: gocam:Object
+- id: MGI:MGI:97373
+  label: Npr3 Mmus
+  type: gocam:Object
+- id: GO:0045669
+  label: positive regulation of osteoblast differentiation
+  type: gocam:Object
+- id: GO:0005576
+  label: extracellular region
+  type: gocam:Object
+- id: GO:0140311
+  label: protein sequestering activity
+  type: gocam:Object
+- id: MGI:MGI:97369
+  label: Nppc Mmus
+  type: gocam:Object
+- id: GO:0045668
+  label: negative regulation of osteoblast differentiation
+  type: gocam:Object
+- id: GO:0005886
+  label: plasma membrane
+  type: gocam:Object
+- id: CL:0007010
+  label: preosteoblast
+  type: gocam:Object
+- id: GO:0005179
+  label: hormone activity
+  type: gocam:Object
+- id: MGI:MGI:97372
+  label: Npr2 Mmus
+  type: gocam:Object
+- id: GO:0004383
+  label: guanylate cyclase activity
+  type: gocam:Object
+- id: CHEBI:16356
+  label: 3',5'-cyclic GMP
+  type: gocam:Object
+- id: GO:0007168
+  label: receptor guanylyl cyclase signaling pathway
+  type: gocam:Object
+- id: ECO:0000314
+  label: direct assay evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000316
+  label: genetic interaction evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000315
+  label: mutant phenotype evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000250
+  label: sequence similarity evidence used in manual assertion
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0001-7646-0052
+  date: '2026-11-26'
+  provided_by:
+  - http://geneontology.org
+  - https://www.uniprot.org
