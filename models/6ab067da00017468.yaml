@@ -523,20 +523,23 @@ activities:
   occurs_in:
     type: CellularAnatomicalEntityAssociation
     evidence:
-    - term: ECO:0000304
-      reference: PMID:24529992
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:O35084
       provenances:
       - contributor:
         - https://orcid.org/0000-0001-7646-0052
-        date: '2026-11-17'
+        date: '2026-12-03'
         provided_by:
-        - http://geneontology.org
+        - https://www.uniprot.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0001-7646-0052
-      date: '2026-11-17'
+      date: '2026-12-03'
       provided_by:
       - http://geneontology.org
+      - https://www.uniprot.org
     term: GO:0005739
     part_of:
       type: CellTypeAssociation
@@ -755,7 +758,7 @@ activities:
     type: CellularAnatomicalEntityAssociation
     evidence:
     - term: ECO:0000314
-      reference: PMID:21812984
+      reference: PMID:21085490
       provenances:
       - contributor:
         - https://orcid.org/0000-0001-7646-0052
@@ -826,16 +829,15 @@ activities:
   molecular_associations:
   - type: MoleculeAssociation
     evidence:
-    - term: ECO:0000250
-      reference: GO_REF:0000024
-      with_objects:
-      - MGI:MGI:2445031
+    - term: ECO:0000314
+      reference: PMID:29211348
       provenances:
       - contributor:
         - https://orcid.org/0000-0001-7646-0052
-        date: '2026-11-17'
+        date: '2026-12-03'
         provided_by:
         - http://geneontology.org
+        - https://www.uniprot.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0001-7646-0052
