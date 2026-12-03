@@ -1,0 +1,295 @@
+id: gomodel:6ab067da00007403
+title: Oxyntomodulin signaling in energy expenditure (Human)
+taxon: NCBITaxon:9606
+status: development
+date_modified: '2026-12-03'
+comments:
+- 'Caveat on the energy expenditure evidence: the direct calorimetry in PMID:29680267
+  was done in rats with OX-SR, an engineered long-acting OXM analogue, not with native
+  OXM; the Glu3 substitution is the tool that removes GCGR activity. No study has
+  yet shown an increase in oxygen consumption with native OXM. Human data are mixed
+  and are NOT used as evidence here: PMID:16619056 reported increased activity-related
+  and total energy expenditure (not resting) after 4 days of subcutaneous OXM in overweight
+  volunteers, whereas PMID:26445112 (OXM infusion) and PMID:28379519 (GLP-1+OXM+PYY
+  infusion) found no significant change in resting energy expenditure.'
+- Curated with GO AI HUB. Human oxyntomodulin (GCG-OXM) signaling via GCGR in energy
+  expenditure, with a GLP1R appetite arm for contrast.
+- 'Energy expenditure arm (GCGR): GCGR signaling part of energy homeostasis (GO:0097009)
+  is IDA from PMID:22421924, where native OXM infused into diet-induced obese mice
+  expressing the HUMAN GCGR lost part of its body-weight-lowering effect when the
+  GCGR was blocked with the small-molecule antagonist Cpd A, and where the GCGR-dead
+  analogue OXMQ3E gave inferior weight loss. ISS (GO_REF:0000024, with RGD:2669) carries
+  the rat evidence of PMID:29680267: the sustained-release OXM analogue OX-SR raised
+  oxygen consumption by 8-20% over 12 h in CLAMS cages with no change in locomotor
+  activity, this increase SURVIVED GLP-1 receptor blockade with exendin 9-39, and
+  was ABOLISHED with the glucagon-receptor-dead analogue OX-SR-Glu3.'
+- 'GLP1R contrast arm: modelled to record that the two OXM effects dissociate. OXM
+  -> GLP1R -> negative regulation of appetite (GO:0032099) is ISS (GO_REF:0000024,
+  with MGI:MGI:99571) from mouse, where the anorectic effect of i.c.v. OXM was preserved
+  in Gcgr-/- mice but abolished in Glp1r-/- mice (PMID:15300587). The same paper shows
+  the dissociation in the other direction: exendin-4, but not OXM, reduced VO2 and
+  respiratory quotient in wild-type mice.'
+- 'Not modelled: the transducers between receptor and output (Gs/GNAS, specific adenylyl
+  cyclase isoform, PKA) - no isoform-level evidence in the cited papers; hepatic glycogenolysis,
+  shown directly for OXM in perfused liver from hGCGR mice (PMID:22421924) but a sibling
+  output rather than the energy expenditure mechanism; brown adipose tissue sympathetic
+  activation and the TRH/TSH axis suggested by rat i.c.v. work (PMID:12388165, abstract
+  only); OXM biosynthesis and secretion (see gomodel:6ab067da00005905, gomodel:6ab067da00007187)
+  and OXM-stimulated insulin secretion (gomodel:6ab067da00006813). Target cell type
+  for GCGR is not asserted: the energy expenditure site is not established.'
+- 'OXM enabler = GCG peptide chain UniProtKB:P01275-PRO_0000011255 (aa 53-89), consistent
+  with gomodel:6ab067da00005905 and gomodel:6ab067da00006813. OXM -> GCGR and OXM
+  -> GLP1R are IDA from cAMP accumulation EC50s in CHO-K1 cells stably expressing
+  the HUMAN glucagon receptor or the HUMAN GLP-1 receptor (PMID:29680267, Table 1,
+  full text): OXM EC50 3.46 nM at GCGR, and a higher EC50 than native GLP-1 at GLP1R.
+  Both receptor arms are part of GO:0007189 because the readout in that assay is adenylyl
+  cyclase-dependent cAMP accumulation.'
+activities:
+- id: gomodel:6ab067da00007403/6ab067da00007405
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:29680267
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-10-13'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-10-13'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:P01275-PRO_0000011255
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0005179
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000305
+      reference: PMID:29680267
+      with_objects:
+      - GO:0005179
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-10-13'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-10-13'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005576
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:29680267
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-10-13'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-10-13'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0007189
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000314
+        reference: PMID:22421924
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-8075-8625
+          date: '2026-10-13'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-10-13'
+        provided_by:
+        - http://geneontology.org
+      term: GO:0097009
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:29680267
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-10-13'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-10-13'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6ab067da00007403/6ab067da00007409
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:29680267
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-10-13'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-10-13'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6ab067da00007403/6ab067da00007411
+- id: gomodel:6ab067da00007403/6ab067da00007411
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:29680267
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-10-13'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-10-13'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:P47871
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0004967
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000305
+      reference: PMID:29680267
+      with_objects:
+      - GO:0004967
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-10-13'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-10-13'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005886
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:29680267
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-10-13'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-10-13'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0007189
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000314
+        reference: PMID:22421924
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-8075-8625
+          date: '2026-10-13'
+          provided_by:
+          - http://geneontology.org
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - RGD:2669
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-8075-8625
+          date: '2026-10-13'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-10-13'
+        provided_by:
+        - http://geneontology.org
+      term: GO:0097009
+molecules:
+- id: gomodel:6ab067da00007403/6ab067da00007409
+  term: UniProtKB:P47871
+objects:
+- id: UniProtKB:P01275-PRO_0000011255
+  label: GCG-OXM Hsap
+  type: gocam:Object
+- id: GO:0005179
+  label: hormone activity
+  type: gocam:Object
+- id: GO:0005576
+  label: extracellular region
+  type: gocam:Object
+- id: GO:0007189
+  label: adenylate cyclase-activating G protein-coupled receptor signaling pathway
+  type: gocam:Object
+- id: GO:0097009
+  label: energy homeostasis
+  type: gocam:Object
+- id: UniProtKB:P47871
+  label: GCGR Hsap
+  type: gocam:Object
+- id: GO:0004967
+  label: glucagon receptor activity
+  type: gocam:Object
+- id: GO:0005886
+  label: plasma membrane
+  type: gocam:Object
+- id: ECO:0000314
+  label: direct assay evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000305
+  label: curator inference used in manual assertion
+  type: gocam:Object
+- id: ECO:0000250
+  label: sequence similarity evidence used in manual assertion
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0002-8075-8625
+  date: '2026-12-03'
+  provided_by:
+  - http://geneontology.org
+  - https://www.uniprot.org
