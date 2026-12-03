@@ -2,7 +2,7 @@ id: gomodel:6ab067da00017468
 title: vitamin D3 biosynthesis regulated by PTH-SIK-CRTC2 (Human)
 taxon: NCBITaxon:9606
 status: development
-date_modified: '2026-12-01'
+date_modified: '2026-12-03'
 comments:
 - 'Curated with GO AI HUB. Human regulation of vitamin D3 (calcitriol) biosynthesis
   in kidney: PTH-PTH1R-PKA (PRKACA) inhibits SIK2/SIK3, releasing CRTC2 to coactivate
@@ -755,20 +755,38 @@ activities:
     type: CellularAnatomicalEntityAssociation
     evidence:
     - term: ECO:0000314
-      reference: PMID:36862513
+      reference: PMID:21812984
       provenances:
       - contributor:
         - https://orcid.org/0000-0001-7646-0052
-        date: '2026-11-17'
+        date: '2026-12-03'
         provided_by:
-        - http://geneontology.org
+        - https://www.uniprot.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0001-7646-0052
-      date: '2026-11-17'
+      date: '2026-12-03'
       provided_by:
-      - http://geneontology.org
-    term: CL:0002306
+      - https://www.uniprot.org
+    term: GO:0005737
+    part_of:
+      type: CellTypeAssociation
+      evidence:
+      - term: ECO:0000314
+        reference: PMID:36862513
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0001-7646-0052
+          date: '2026-12-03'
+          provided_by:
+          - https://www.uniprot.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7646-0052
+        date: '2026-12-03'
+        provided_by:
+        - https://www.uniprot.org
+      term: CL:0002306
   part_of:
     type: BiologicalProcessAssociation
     evidence:
@@ -1005,10 +1023,10 @@ molecules:
   term: UniProtKB:Q9H0K1
 - id: gomodel:6ab067da00017468/6ab067da00017550
   term: UniProtKB:Q53ET0
-- id: gomodel:6ab067da00017468/6ab067da00017533
-  term: UniProtKB:Q9Y2K2
 - id: gomodel:6ab067da00017468/6ab067da00017472
   term: UniProtKB:Q03431
+- id: gomodel:6ab067da00017468/6ab067da00017533
+  term: UniProtKB:Q9Y2K2
 - id: gomodel:6ab067da00017468/6ab067da00017547
   term: UniProtKB:Q53ET0
 - id: gomodel:6ab067da00017468/6ab067da00017564
@@ -1118,7 +1136,7 @@ objects:
 provenances:
 - contributor:
   - https://orcid.org/0000-0001-7646-0052
-  date: '2026-12-01'
+  date: '2026-12-03'
   provided_by:
   - http://geneontology.org
   - https://www.uniprot.org
