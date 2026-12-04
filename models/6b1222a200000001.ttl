@@ -1,0 +1,1961 @@
+@prefix : <http://model.geneontology.org/6b1222a200000001#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://model.geneontology.org/6b1222a200000001> .
+
+<http://model.geneontology.org/6b1222a200000001> rdf:type owl:Ontology ;
+                                                  owl:versionIRI <http://model.geneontology.org/6b1222a200000001> ;
+                                                  <http://geneontology.org/lego/modelstate> "development"^^xsd:string ;
+                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                  <http://purl.org/dc/elements/1.1/title> "DSB processing and Tel1 signalling via MRX (S. cerevisiae)"^^xsd:string ;
+                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string ;
+                                                  rdfs:comment "Curated with GO AI HUB. Mitotic DNA double-strand break end processing by MRX-Sae2, Exo1 and Sgs1-Dna2-RPA, and MRX-dependent Tel1 activation of Rad53, in S. cerevisiae."^^xsd:string ;
+                                                  <https://w3id.org/biolink/vocab/in_taxon> <http://purl.obolibrary.org/obo/NCBITaxon_559292> .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://geneontology.org/lego/evidence
+<http://geneontology.org/lego/evidence> rdf:type owl:AnnotationProperty .
+
+
+###  http://geneontology.org/lego/evidence-with
+<http://geneontology.org/lego/evidence-with> rdf:type owl:AnnotationProperty .
+
+
+###  http://geneontology.org/lego/modelstate
+<http://geneontology.org/lego/modelstate> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/contributor
+<http://purl.org/dc/elements/1.1/contributor> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/date
+<http://purl.org/dc/elements/1.1/date> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/source
+<http://purl.org/dc/elements/1.1/source> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+<http://purl.org/dc/elements/1.1/title> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/pav/providedBy
+<http://purl.org/pav/providedBy> rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/biolink/vocab/in_taxon
+<https://w3id.org/biolink/vocab/in_taxon> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://purl.obolibrary.org/obo/BFO_0000050
+<http://purl.obolibrary.org/obo/BFO_0000050> rdf:type owl:ObjectProperty .
+
+
+###  http://purl.obolibrary.org/obo/BFO_0000066
+<http://purl.obolibrary.org/obo/BFO_0000066> rdf:type owl:ObjectProperty .
+
+
+###  http://purl.obolibrary.org/obo/RO_0002233
+<http://purl.obolibrary.org/obo/RO_0002233> rdf:type owl:ObjectProperty .
+
+
+###  http://purl.obolibrary.org/obo/RO_0002333
+<http://purl.obolibrary.org/obo/RO_0002333> rdf:type owl:ObjectProperty .
+
+
+###  http://purl.obolibrary.org/obo/RO_0002413
+<http://purl.obolibrary.org/obo/RO_0002413> rdf:type owl:ObjectProperty .
+
+
+###  http://purl.obolibrary.org/obo/RO_0002629
+<http://purl.obolibrary.org/obo/RO_0002629> rdf:type owl:ObjectProperty .
+
+
+###  http://purl.obolibrary.org/obo/RO_0012009
+<http://purl.obolibrary.org/obo/RO_0012009> rdf:type owl:ObjectProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://identifiers.org/sgd/S000000065
+<http://identifiers.org/sgd/S000000065> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000000184
+<http://identifiers.org/sgd/S000000184> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000001207
+<http://identifiers.org/sgd/S000001207> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000002777
+<http://identifiers.org/sgd/S000002777> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000003143
+<http://identifiers.org/sgd/S000003143> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000004802
+<http://identifiers.org/sgd/S000004802> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000004837
+<http://identifiers.org/sgd/S000004837> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000005194
+<http://identifiers.org/sgd/S000005194> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000005559
+<http://identifiers.org/sgd/S000005559> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000006074
+<http://identifiers.org/sgd/S000006074> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000217657
+<http://identifiers.org/sgd/S000217657> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000217771
+<http://identifiers.org/sgd/S000217771> rdf:type owl:Class .
+
+
+###  http://identifiers.org/sgd/S000217803
+<http://identifiers.org/sgd/S000217803> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/ECO_0000314
+<http://purl.obolibrary.org/obo/ECO_0000314> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/ECO_0000315
+<http://purl.obolibrary.org/obo/ECO_0000315> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/ECO_0000316
+<http://purl.obolibrary.org/obo/ECO_0000316> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/ECO_0000353
+<http://purl.obolibrary.org/obo/ECO_0000353> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0000077
+<http://purl.obolibrary.org/obo/GO_0000077> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0000729
+<http://purl.obolibrary.org/obo/GO_0000729> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0004674
+<http://purl.obolibrary.org/obo/GO_0004674> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0005634
+<http://purl.obolibrary.org/obo/GO_0005634> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0007095
+<http://purl.obolibrary.org/obo/GO_0007095> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0008047
+<http://purl.obolibrary.org/obo/GO_0008047> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0035591
+<http://purl.obolibrary.org/obo/GO_0035591> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0035861
+<http://purl.obolibrary.org/obo/GO_0035861> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0043138
+<http://purl.obolibrary.org/obo/GO_0043138> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0051908
+<http://purl.obolibrary.org/obo/GO_0051908> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_0140656
+<http://purl.obolibrary.org/obo/GO_0140656> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_1990238
+<http://purl.obolibrary.org/obo/GO_1990238> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_1990600
+<http://purl.obolibrary.org/obo/GO_1990600> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/GO_1990601
+<http://purl.obolibrary.org/obo/GO_1990601> rdf:type owl:Class .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000024
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000024> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0140656> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000029> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002233> <http://model.geneontology.org/6b1222a200000001/6b1222a200000027> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000025> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002629> <http://model.geneontology.org/6b1222a200000001/6b1222a200000031> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000024> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000029> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000030> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000024> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002233> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000027> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000028> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000024> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000025> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000026> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000024> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002629> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000031> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000132> ,
+                                           <http://model.geneontology.org/6b1222a200000001/6b1222a200000133> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000025
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000025> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000003143> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000026
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000026> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:29321179"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000027
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000027> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000004837> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000028
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000028> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:29321179"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000029
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000029> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000729> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000030
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000030> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:26490958"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000031
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000031> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_1990238> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000036> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000066> <http://model.geneontology.org/6b1222a200000001/6b1222a200000038> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000032> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002413> <http://model.geneontology.org/6b1222a200000001/6b1222a200000115> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000031> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000036> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000037> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000031> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000038> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000039> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000031> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000032> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000033> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000031> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002413> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000115> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000136> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000032
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000032> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000004837> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000034> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000032> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000034> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000035> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000033
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000033> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:29321179"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000034
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000034> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000217771> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000035
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000035> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000353> ;
+                                                                  <http://geneontology.org/lego/evidence-with> "SGD:S000002777|SGD:S000005194"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:9845372"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000036
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000036> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000729> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000037
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000037> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20834227"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000038
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000038> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0035861> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000039
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000039> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:27746018"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000040
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000040> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0008047> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000049> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000066> <http://model.geneontology.org/6b1222a200000001/6b1222a200000051> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002233> <http://model.geneontology.org/6b1222a200000001/6b1222a200000045> ,
+                                                                                                              <http://model.geneontology.org/6b1222a200000001/6b1222a200000047> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000041> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002629> <http://model.geneontology.org/6b1222a200000001/6b1222a200000031> ,
+                                                                                                              <http://model.geneontology.org/6b1222a200000001/6b1222a200000064> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000040> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000049> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000050> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000040> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000051> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000052> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000040> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002233> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000045> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000046> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000040> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002233> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000047> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000048> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000040> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000041> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000042> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000040> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002629> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000031> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000134> ,
+                                           <http://model.geneontology.org/6b1222a200000001/6b1222a200000135> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000040> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002629> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000064> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000137> ,
+                                           <http://model.geneontology.org/6b1222a200000001/6b1222a200000138> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000041
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000041> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000005194> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000043> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000041> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000043> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000044> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000042
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000042> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:31073030"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000043
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000043> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000217771> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000044
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000044> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000353> ;
+                                                                  <http://geneontology.org/lego/evidence-with> "SGD:S000002777|SGD:S000004837"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:9845372"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000045
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000045> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000000184> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000046
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000046> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:31073030"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000047
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000047> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000004837> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000048
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000048> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:29321179"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000049
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000049> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000729> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000050
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000050> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20834227"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000051
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000051> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0005634> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000052
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000052> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:9845372"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000053
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000053> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0035591> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000060> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000066> <http://model.geneontology.org/6b1222a200000001/6b1222a200000062> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002233> <http://model.geneontology.org/6b1222a200000001/6b1222a200000058> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000054> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0012009> <http://model.geneontology.org/6b1222a200000001/6b1222a200000064> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000053> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000060> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000061> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000053> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000062> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000063> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000053> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002233> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000058> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000059> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000053> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000054> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000055> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000053> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0012009> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000064> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000139> ,
+                                           <http://model.geneontology.org/6b1222a200000001/6b1222a200000140> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000054
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000054> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000002777> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000056> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000054> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000056> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000057> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000055
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000055> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:12923051"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000056
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000056> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000217771> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000057
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000057> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000353> ;
+                                                                  <http://geneontology.org/lego/evidence-with> "SGD:S000004837|SGD:S000005194"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:9845372"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000058
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000058> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000000184> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000059
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000059> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000353> ;
+                                                                  <http://geneontology.org/lego/evidence-with> "SGD:S000000184"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:12923051"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000060
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000060> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000077> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000061
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000061> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:12923051"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000062
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000062> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0035861> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000063
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000063> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:12923051"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000064
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000064> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0004674> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000069> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000066> <http://model.geneontology.org/6b1222a200000001/6b1222a200000071> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002233> <http://model.geneontology.org/6b1222a200000001/6b1222a200000067> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000065> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002629> <http://model.geneontology.org/6b1222a200000001/6b1222a200000073> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000064> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000069> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000070> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000064> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000071> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000072> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000064> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002233> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000067> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000068> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000064> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000065> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000066> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000064> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002629> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000073> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000141> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000065
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000065> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000000184> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000066
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000066> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:31073030"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000067
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000067> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000006074> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000068
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000068> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:31073030"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000069
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000069> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000077> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000070
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000070> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:12923051"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000071
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000071> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0035861> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000072
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000072> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:12923051"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000073
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000073> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0004674> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000076> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000074> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000073> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000076> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000077> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000073> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000074> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000075> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000074
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000074> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000006074> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000075
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000075> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:17114794"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000076
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000076> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0007095> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000077
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000077> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:7926756"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000078
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000078> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0043138> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000083> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000066> <http://model.geneontology.org/6b1222a200000001/6b1222a200000085> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000079> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002413> <http://model.geneontology.org/6b1222a200000001/6b1222a200000087> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000078> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000083> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000084> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000078> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000085> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000086> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000078> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000079> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000080> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000078> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002413> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000087> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000145> ,
+                                           <http://model.geneontology.org/6b1222a200000001/6b1222a200000146> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000079
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000079> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000004802> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000081> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000079> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000081> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000082> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000080
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000080> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:9545297"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000081
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000081> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000217657> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000082
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000082> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:25588990"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000083
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000083> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000729> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000084
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000084> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:18805091"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000085
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000085> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0035861> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000086
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000086> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20834227"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000087
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000087> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_1990601> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000091> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000066> <http://model.geneontology.org/6b1222a200000001/6b1222a200000093> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000088> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000087> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000091> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000092> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000087> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000093> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000094> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000087> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000088> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000089> ,
+                                           <http://model.geneontology.org/6b1222a200000001/6b1222a200000090> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000088
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000088> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000001207> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000089
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000089> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20811461"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000090
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000090> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20811460"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000091
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000091> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000729> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000092
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000092> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:18805091"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000093
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000093> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0035861> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000094
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000094> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20834227"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000095
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000095> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0008047> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000100> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000066> <http://model.geneontology.org/6b1222a200000001/6b1222a200000102> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002233> <http://model.geneontology.org/6b1222a200000001/6b1222a200000098> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000096> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002629> <http://model.geneontology.org/6b1222a200000001/6b1222a200000078> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000095> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000100> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000101> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000095> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000102> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000103> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000095> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002233> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000098> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000099> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000095> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000096> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000097> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000095> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002629> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000078> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000143> ,
+                                           <http://model.geneontology.org/6b1222a200000001/6b1222a200000144> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000096
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000096> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000217803> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000097
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000097> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20811461"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000098
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000098> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000004802> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000099
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000099> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20811461"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000100
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000100> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000729> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000101
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000101> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:23706822"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000102
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000102> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0005634> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000103
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000103> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:34741010"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000104
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000104> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_1990600> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000111> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000066> <http://model.geneontology.org/6b1222a200000001/6b1222a200000113> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002233> <http://model.geneontology.org/6b1222a200000001/6b1222a200000109> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000105> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002629> <http://model.geneontology.org/6b1222a200000001/6b1222a200000087> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000104> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000111> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000112> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000104> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000113> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000114> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000104> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002233> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000109> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000110> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000104> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000105> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000106> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000104> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002629> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000087> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000142> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000105
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000105> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000000065> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000107> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000105> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000107> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000108> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000106
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000106> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:34764291"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000107
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000107> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000217803> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000108
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000108> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:2554144"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000109
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000109> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000001207> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000110
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000110> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:34764291"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000111
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000111> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000729> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000112
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000112> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:23706822"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000113
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000113> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0035861> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000114
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000114> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:23706822"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000115
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000115> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0051908> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000118> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000066> <http://model.geneontology.org/6b1222a200000001/6b1222a200000121> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000116> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000115> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000118> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000119> ,
+                                           <http://model.geneontology.org/6b1222a200000001/6b1222a200000120> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000115> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000121> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000122> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000115> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000116> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000117> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000116
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000116> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000005559> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000117
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000117> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:23589858"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000118
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000118> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000729> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000119
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000119> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:18805091"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000120
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000120> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000316> ;
+                                                                  <http://geneontology.org/lego/evidence-with> "SGD:S000004802"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:18805091"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000121
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000121> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0035861> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000122
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000122> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20834227"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000123
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000123> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0008047> ;
+                                                                  <http://purl.obolibrary.org/obo/BFO_0000050> <http://model.geneontology.org/6b1222a200000001/6b1222a200000130> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002233> <http://model.geneontology.org/6b1222a200000001/6b1222a200000126> ,
+                                                                                                              <http://model.geneontology.org/6b1222a200000001/6b1222a200000128> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002333> <http://model.geneontology.org/6b1222a200000001/6b1222a200000124> ;
+                                                                  <http://purl.obolibrary.org/obo/RO_0002629> <http://model.geneontology.org/6b1222a200000001/6b1222a200000078> ,
+                                                                                                              <http://model.geneontology.org/6b1222a200000001/6b1222a200000115> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000123> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000130> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000131> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000123> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002233> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000126> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000127> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000123> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002233> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000128> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000129> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000123> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002333> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000124> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000125> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000123> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002629> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000078> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000149> ,
+                                           <http://model.geneontology.org/6b1222a200000001/6b1222a200000150> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://model.geneontology.org/6b1222a200000001/6b1222a200000123> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/RO_0002629> ;
+   owl:annotatedTarget <http://model.geneontology.org/6b1222a200000001/6b1222a200000115> ;
+   <http://geneontology.org/lego/evidence> <http://model.geneontology.org/6b1222a200000001/6b1222a200000147> ,
+                                           <http://model.geneontology.org/6b1222a200000001/6b1222a200000148> ;
+   <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+   <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+   <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string
+ ] .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000124
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000124> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000217771> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000125
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000125> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:23589858"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000126
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000126> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000005559> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000127
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000127> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:23589858"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000128
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000128> rdf:type owl:NamedIndividual ,
+                                                                           <http://identifiers.org/sgd/S000004802> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000129
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000129> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20811460"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000130
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000130> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/GO_0000729> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000131
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000131> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20834227"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000132
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000132> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:29321179"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000133
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000133> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:30275497"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000134
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000134> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:29321179"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000135
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000135> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:30819891"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000136
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000136> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:29321179"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000137
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000137> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:31073030"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000138
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000138> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:30698745"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000139
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000139> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:12923051"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000140
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000140> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:21402778"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000141
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000141> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:12923051"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000142
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000142> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:34764291"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000143
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000143> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20811461"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000144
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000144> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:30224356"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000145
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000145> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20811461"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000146
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000146> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20811460"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000147
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000147> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:23589858"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000148
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000148> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000315> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20834227"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000149
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000149> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20811460"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  http://model.geneontology.org/6b1222a200000001/6b1222a200000150
+<http://model.geneontology.org/6b1222a200000001/6b1222a200000150> rdf:type owl:NamedIndividual ,
+                                                                           <http://purl.obolibrary.org/obo/ECO_0000314> ;
+                                                                  <http://purl.org/dc/elements/1.1/contributor> "https://orcid.org/0000-0001-6787-2901"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/date> "2026-12-04"^^xsd:string ;
+                                                                  <http://purl.org/dc/elements/1.1/source> "PMID:20811461"^^xsd:string ;
+                                                                  <http://purl.org/pav/providedBy> "http://geneontology.org"^^xsd:string .
+
+
+###  Generated by the OWL API (version 4.5.15) https://github.com/owlcs/owlapi
+
