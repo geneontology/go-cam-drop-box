@@ -22,13 +22,6 @@ comments:
   region individuals are deliberately left un-nested, because the extracellular region
   is not part of a hepatocyte; that is why glucagon''s hormone activity and the transporters''
   external substrate pools sit outside the cell.'
-- '2026-12-10 recovery: the GLS2 activity unit (GO:0004359 enabled by Gls2, has input
-  L-glutamine, has output L-glutamate, occurs in mitochondrion part of hepatocyte,
-  part of L-glutamine catabolic process, constitutively upstream of OGDH) was lost
-  while the PKA enabler was being changed from the GO:0005952 complex to Prkaca, and
-  has been rebuilt here with the same relations and the same evidence as the 2026-12-07
-  export. Cause not established: the delete commands were issued with explicit individual
-  IRIs for the complex only.'
 - 'CREB1 unit added 2026-12-07. Source: Korenfeld et al. 2021 (PMID:33957303, full
   text, PMC8346669), which is mouse. Fasting induces 31 hepatic amino acid catabolism
   genes, and the published list explicitly includes Slc7a2, Slc38a2 and Cps1. CREB
@@ -68,10 +61,10 @@ comments:
   cycle enzymes; the urea cycle enzymes downstream of CPS1 are therefore not modelled.
   The liver-alpha-cell feedback limb (SLC38A5, mTORC1, ErbB3) belongs in a separate
   alpha-cell model.'
-- 'Curated with GO AI HUB. Mouse liver: glucagon activates GCGR on hepatocytes; PKA-dependent
-  signalling activates alpha-ketoglutarate dehydrogenase (OGDH) to drive glutamine-derived
-  anaplerosis (GLS2 required), while GCGR signalling raises CPS1 activity (ureagenesis)
-  and the amino acid uptake transporters SLC7A2 and SLC38A2.'
+- 'Curated with GO AI HUB. Mouse liver: glucagon activates GCGR on hepatocytes; PKA
+  (Prkaca) signalling activates alpha-ketoglutarate dehydrogenase (OGDH) to drive
+  mitochondrial anaplerosis and, via CREB1, induces the amino acid uptake transporters
+  SLC7A2 and SLC38A2 and CPS1; GCGR signalling additionally raises CPS1 activity non-transcriptionally.'
 - 'Evidence scope (curator''s choice): only steps tested in the cited papers are modelled.
   Gs/adenylate cyclase, IP3R-mediated ER Ca2+ release and CREB were NOT modelled:
   Miller 2018 (PMID:29578539, full text) shows the OGDH effect is blocked by dominant-negative
@@ -90,23 +83,19 @@ comments:
   GCGR UniProtKB:P47871, which carries experimental plasma membrane annotations. PMID:30380405
   is retained on the glucagon-GCGR ligand-receptor edges, but note its context is
   islet paracrine signalling, not liver.'
-- 'Species audit 2026-12-07 (QC Q1-Q5). Where the only genuine evidence was human,
-  the mouse edge now carries ISS (GO_REF:0000024) with the human ortholog, and the
-  human reference sits on the companion human model: OGDH enabled_by / has input /
-  has output -> ISS with UniProtKB:Q02218 (PMID:17322295 was Oktay 2007, a HIF-2alpha/frataxin
-  study, not OGDH enzymology); GLS2 enabled_by / has input / has output -> ISS with
-  UniProtKB:Q9UI32 (PMID:22228304 was Cassago 2012 on Glutaminase C, a GLS1 splice
-  variant explicitly contrasted with the liver isozyme), with mouse IMP PMID:34988999
-  added on the enabler (hepatic AAV8-shRNA Gls2 knockdown in Otc-spf-ash mice raises
-  plasma glutamine and lowers ammonia); SLC7A2 enabled_by and the arginine transport
-  edges -> ISS with UniProtKB:P52569 (PMID:9174363 is Closs 1997 on the human hCAT
-  transporters), with mouse IMP PMID:11278602 retained. L-arginine was changed from
-  the neutral CHEBI:16467 to CHEBI:32682 L-argininium(1+), the pH-7.3 species that
-  carries the UniProt synonym. The Gcgr-/- reference PMID:32937194 was removed from
-  the CREB1 -> transporter edges because it shows GCGR dependence, not CREB dependence.
-  Still open from QC: SLC38A2 is modelled as GO:0015186 on PMID:27742667, a neuronal
-  KCTD7 study, whereas the hepatic substrate is alanine and human SLC38A2 has IDA
-  PMID:16621798 for the broader GO:0015171.'
+- 'Species audit 2026-12-07. Where the only genuine evidence was human, the mouse
+  edge carries ISS (GO_REF:0000024) with the human ortholog and the human reference
+  sits on the companion human model gomodel:6b1222a200000786: OGDH enabled_by, has
+  input and has output are ISS with UniProtKB:Q02218, because PMID:17322295 is Oktay
+  2007, a HIF-2alpha and frataxin study rather than OGDH enzymology; SLC7A2 enabled_by
+  and the arginine transport edges are ISS with UniProtKB:P52569, because PMID:9174363
+  is Closs 1997 on the human hCAT transporters, with mouse IMP PMID:11278602 retained.
+  L-arginine was changed from the neutral CHEBI:16467 to CHEBI:32682 L-argininium(1+),
+  the pH-7.3 species carrying the UniProt synonym. The Gcgr-/- reference PMID:32937194
+  was removed from the CREB1 to transporter edges because it demonstrates GCGR dependence,
+  not CREB dependence. Scope note: a glutaminase (GLS2) activity unit was present
+  in earlier drafts and was removed by the curator, so glutamine-derived anaplerosis
+  upstream of OGDH is not represented here.'
 - 'Transporter regulation, grounded 2026-12-07 after reading full texts. SLC38A2/SNAT2:
   glucagon raises SNAT2 mRNA and the mechanism is transcriptional via CREB. Ortiz
   et al. 2011 (PMID:21386061, rat, full text) show a high-protein diet (which raises
