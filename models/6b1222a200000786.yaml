@@ -22,35 +22,25 @@ comments:
   region individuals are deliberately left un-nested, because the extracellular region
   is not part of a hepatocyte; that is why glucagon''s hormone activity and the transporters''
   external substrate pools sit outside the cell.'
-- '2026-12-10 recovery: the GLS2 activity unit was lost while the PKA enabler was
-  being changed from the GO:0005952 complex to PRKACA, and has been rebuilt with the
-  same relations and evidence as the 2026-12-07 export (enabled by GLS2 IDA PMID:33746066,
-  has input L-glutamine and has output L-glutamate IDA PMID:33746066, occurs in mitochondrion
-  IDA PMID:20351271 part of hepatocyte ISS, part of L-glutamine catabolic process
-  IMP PMID:29578539, constitutively upstream of OGDH ISS). The orphaned L-glutamate(1-)
-  individual left by the loss was reused rather than duplicated. The GCG ''enabled
-  by'' edge was initially reported lost by a diff but proved to be intact.'
 - Curated with GO AI HUB. Human companion to the mouse model gomodel:6b1222a200000603.
-  Glucagon activates GCGR on hepatocytes; PKA-dependent signalling activates OGDH
-  for glutamine-derived anaplerosis (GLS2 required) and, via CREB1, induces the amino
-  acid transporters SLC7A2 and SLC38A2 and CPS1; GCGR also raises CPS1 activity non-transcriptionally.
-- 'Evidence policy: every edge carries a genuine HUMAN experimental reference where
-  one exists, otherwise ISS (GO_REF:0000024) with the mouse ortholog. Human references
-  used: PMID:22037645 (GCG hormone activity and secretion), PMID:32937194 (glucagon
-  increases urea output in primary human hepatocytes, Fig 3D), PMID:9287038 and PMID:19657311
-  and PMID:28514451 (GCGR activity, plasma membrane, adenylate cyclase-activating
-  pathway), PMID:24495017 (human OGDH E1 regulation and activity), PMID:33746066 (Ferreira
-  2021: crystal structure of the human GLS2 catalytic domain with kinetics, K0.5,
-  phosphate activation and active-site mutants - the definitive GLS2 enzymology, and
-  the reason the mouse model now carries ISS for this step), PMID:20351271 (GLS2 mitochondrion),
-  PMID:29578539 (GLS2 L581P gain-of-function in cryopreserved human hepatocytes raises
-  glutaminolysis), PMID:8486760 (CPS1 deficiency patients), PMID:9174363 (Closs 1997:
-  human hCAT-2 arginine transport - this paper was previously misused on the mouse
-  gene and now sits where it belongs), PMID:15581851 and PMID:16621798 (SLC38A2 plasma
-  membrane and amino acid transport), PMID:11522779 (CREB1 transcription activator
-  activity and nucleus). The whole causal chain is ISS from mouse because the physiology
-  (PKA inhibition, Gcgr-/-, chronic GCGR agonism, CREB ChIP and dominant-negative
-  CREB) was done in mouse.'
+  Glucagon activates GCGR on hepatocytes; PKA (PRKACA) signalling activates OGDH for
+  mitochondrial anaplerosis and, via CREB1, induces the amino acid transporters SLC7A2
+  and SLC38A2 and CPS1; GCGR also raises CPS1 activity non-transcriptionally.
+- 'Evidence policy: every edge carries a genuine human experimental reference where
+  one exists, otherwise ISS (GO_REF:0000024) with the mouse ortholog, and the whole
+  causal chain is ISS because the physiology (PKA inhibition, Gcgr-/-, chronic GCGR
+  agonism, CREB ChIP and dominant-negative CREB) was done in mouse. Human references
+  used: PMID:32193322 (Qiao 2020, human GCGR bound to glucagon), PMID:32937194 (glucagon
+  increases urea output in primary human hepatocytes), PMID:9287038, PMID:19657311
+  and PMID:28514451 (GCGR activity, plasma membrane and the adenylate cyclase-activating
+  pathway), PMID:21812984 (PRKACA catalytic subunits and cytoplasm), PMID:24495017
+  (human OGDH E1 regulation and activity), PMID:8486760 (CPS1 deficiency patients),
+  PMID:9174363 (Closs 1997, human hCAT-2 arginine transport, which was moved off the
+  mouse gene in the same pass), PMID:15581851 and PMID:16621798 (SLC38A2 plasma membrane
+  and amino acid transport) and PMID:11522779 (CREB1 transcription activator activity
+  and nucleus). Scope note: a glutaminase (GLS2) activity unit was present in earlier
+  drafts and was removed by the curator, so glutamine-derived anaplerosis upstream
+  of OGDH is not represented here.'
 - 'Known limitations carried over from the mouse model: SLC38A2 is modelled with GO:0015186
   to stay aligned with the mouse model, by ISS; human SLC38A2 in fact has direct evidence
   only for the broader GO:0015171 (IDA PMID:16621798), and the hepatically relevant
@@ -59,10 +49,7 @@ comments:
   peptide used in the mouse work inhibits the CREB family broadly, and PMID:24595858
   reports that hepatocyte-specific Creb1 deletion alone has no non-redundant effect
   on hepatic glucose metabolism. Hepatocyte assignment for CPS1 and the transporters
-  derives from whole-liver data. GO has no experimental annotation for human GLS2
-  glutaminase activity, so PMID:33746066 is cited here directly; a GO annotation request
-  for UniProtKB:Q9UI32 GO:0004359 IDA PMID:33746066 would let the mouse ISS point
-  at a properly annotated source.'
+  derives from whole-liver data rather than cell-sorted data.'
 activities:
 - id: gomodel:6b1222a200000786/6b1222a200000810
   enabled_by:
