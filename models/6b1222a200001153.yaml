@@ -1,0 +1,100 @@
+id: gomodel:6b1222a200001153
+title: 'Replacing GO:1901232 annotations with GO-CAM: sec14l8 and plcd4a in convergent
+  extension during body axis elongation (zebrafish) - PMID:28463110'
+taxon: NCBITaxon:7955
+status: development
+date_modified: '2026-12-09'
+comments:
+- 'Demonstration for go-ontology#32986: the three ZFIN annotations to obsoleted GO:1901232
+  (regulation of convergent extension involved in axis elongation) from PMID:28463110
+  (sec14l8 IMP, sec14l8 IGI with plcd4a, plcd4a IGI with sec14l8), each as root MF
+  causally upstream of or within GO:0060026 (convergent extension) part of GO:0003401
+  (body axis elongation).'
+activities:
+- id: gomodel:6b1222a200001153/6b1222a200001154
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:28463110
+      with_objects:
+      - ZFIN:ZDB-GENO-171109-4
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    - term: ECO:0000316
+      reference: PMID:28463110
+      with_objects:
+      - ZFIN:ZDB-GENE-050208-654
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8151-7479
+      date: '2026-12-09'
+      provided_by:
+      - http://geneontology.org
+    term: ZFIN:ZDB-GENE-060526-180
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0003674
+- id: gomodel:6b1222a200001153/6b1222a200001160
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:28463110
+      with_objects:
+      - ZFIN:ZDB-GENE-060526-180
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8151-7479
+      date: '2026-12-09'
+      provided_by:
+      - http://geneontology.org
+    term: ZFIN:ZDB-GENE-050208-654
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0003674
+molecules: []
+objects:
+- id: GO:0003674
+  label: molecular_function
+  type: gocam:Object
+- id: ZFIN:ZDB-GENE-060526-180
+  label: sec14l8 Drer
+  type: gocam:Object
+- id: GO:0060026
+  label: convergent extension
+  type: gocam:Object
+- id: GO:0003401
+  label: axis elongation
+  type: gocam:Object
+- id: ECO:0000315
+  label: mutant phenotype evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000316
+  label: genetic interaction evidence used in manual assertion
+  type: gocam:Object
+- id: ZFIN:ZDB-GENE-050208-654
+  label: plcd4a Drer
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0002-8151-7479
+  date: '2026-12-09'
+  provided_by:
+  - http://geneontology.org
