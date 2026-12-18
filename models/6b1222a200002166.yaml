@@ -1,0 +1,99 @@
+id: gomodel:6b1222a200002166
+title: Test of GPAD output for 'immediately constitutively upstream of'
+taxon: NCBITaxon:6239
+status: development
+date_modified: '2026-12-16'
+activities:
+- id: gomodel:6b1222a200002166/6b1222a200002170
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000318
+      reference: GO_REF:0000033
+      with_objects:
+      - PANTHER:PTN000430171
+      - SGD:S000000595
+      - SGD:S000001149
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-1706-4196
+        date: '2026-12-16'
+        provided_by:
+        - http://www.wormbase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-1706-4196
+      date: '2026-12-16'
+      provided_by:
+      - http://www.wormbase.org
+    term: WB:WBGene00006793
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0060090
+- id: gomodel:6b1222a200002166/6b1222a200002167
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:43193161
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-1706-4196
+        date: '2026-12-16'
+        provided_by:
+        - http://www.wormbase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-1706-4196
+      date: '2026-12-16'
+      provided_by:
+      - http://www.wormbase.org
+    term: WB:WBGene00016984
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0008188
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:43193161
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-1706-4196
+        date: '2026-12-16'
+        provided_by:
+        - http://www.wormbase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-1706-4196
+      date: '2026-12-16'
+      provided_by:
+      - http://www.wormbase.org
+    predicate: RO:0019004
+    downstream_activity: gomodel:6b1222a200002166/6b1222a200002170
+molecules: []
+objects:
+- id: GO:0008188
+  label: neuropeptide receptor activity
+  type: gocam:Object
+- id: WB:WBGene00016984
+  label: npr-8 Cele
+  type: gocam:Object
+- id: ECO:0000314
+  label: direct assay evidence used in manual assertion
+  type: gocam:Object
+- id: GO:0060090
+  label: molecular adaptor activity
+  type: gocam:Object
+- id: WB:WBGene00006793
+  label: unc-59 Cele
+  type: gocam:Object
+- id: ECO:0000318
+  label: biological aspect of ancestor evidence used in manual assertion
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0002-1706-4196
+  date: '2026-12-16'
+  provided_by:
+  - http://www.wormbase.org
