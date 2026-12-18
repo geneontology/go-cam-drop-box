@@ -1,0 +1,26 @@
+id: gomodel:6b1222a200001061
+title: SCRATCH relation export test (delete)
+taxon: NCBITaxon:7955
+status: development
+date_modified: '2026-12-09'
+activities: []
+molecules: []
+objects:
+- id: GO:0003674
+  label: molecular_function
+  type: gocam:Object
+- id: ZFIN:ZDB-GENE-081222-2
+  label: plcd3b Drer
+  type: gocam:Object
+- id: GO:0060026
+  label: convergent extension
+  type: gocam:Object
+- id: GO:0003401
+  label: axis elongation
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0002-8151-7479
+  date: '2026-12-09'
+  provided_by:
+  - http://geneontology.org
