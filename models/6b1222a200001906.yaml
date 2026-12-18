@@ -1,0 +1,477 @@
+id: gomodel:6b1222a200001906
+title: Central GLP1R control of iBAT heat generation (Mouse)
+taxon: NCBITaxon:10090
+status: development
+date_modified: '2026-12-15'
+comments:
+- 'BETA-ADRENERGIC REDUNDANCY: the effector unit uses Adrb3, but beta-adrenergic control
+  of iBAT is not Adrb3-exclusive. PMID:7738011 shows beta1, beta2 and beta3 subtypes
+  all regulate the Ucp gene in immortalized brown adipocytes; beta3-knockout mice
+  upregulate Adrb1 in BAT (PMID:7493988) and a beta1/beta2/beta3 triple knockout is
+  required for cold-sensitivity with impaired UCP1 (PMID:12387862). PMID:10207024
+  further shows beta3 can couple to Gi as well as Gs.'
+- Curated with GO AI HUB. Central oxyntomodulin (OXM) signalling via GLP1R driving
+  interscapular brown adipose tissue (iBAT) heat generation in mouse, from PMID:22933116
+  (Lockie et al., Diabetes 2012).
+- GCGR WAS NOT TESTED in this study. The authors state they 'cannot exclude that the
+  GCGR contributes to the iBAT activation induced by ICV OXM in WT mice' and call
+  for ICV OXM in GCGR-deficient mice. No GCGR edge is asserted here.
+- 'GLP1R DEPENDENCE is the central result and the basis of the IMP evidence: ICV OXM
+  raised iBAT temperature over 6 days in WT but not at all in Glp1r-/- (Fig. 4A vs
+  4B), and the entire iBAT gene programme (Pgc1a, Ucp1, Dio2, Fgf21, Mct1, Glut4,
+  Lpl, Aacs, Fasn) rose in WT but not in Glp1r-/- (Fig. 5A-I), against pair-fed controls.'
+- GNAS, adenylyl cyclase and PKA are deliberately omitted. Their coupling to beta-adrenergic
+  receptors in brown fat is demonstrated only in immortalized or 3T3-L1 cell lines
+  (PMID:7738011, PMID:17032647), and PMID:17032647 reports 20-25% of the lipolytic
+  response is PKA-independent via Src/EGFR-ERK. Asserting them here would attach cell-line
+  inference to an in vivo mouse genetic result.
+- 'NEGATIVE DATA (not representable as assertions): ICV OXM did NOT change Cpt1b,
+  Prdm16 or Nrf1 expression (Fig. 5J-L). Unchanged Prdm16 argues against brown fat
+  cell differentiation (GO:0050873) and unchanged Nrf1 against mitochondrial biogenesis,
+  supporting an acute adrenergic/thermogenic activation instead.'
+- 'PHARMACOLOGICAL CAVEAT: all effects follow intracerebroventricular (ICV) administration
+  of OXM (1 nmol bolus; 0.75-2.5 nmol/day infusion). Equimolar intraperitoneal dosing
+  had no effect on iBAT temperature (Fig. 2K), so the action is central. However Fig.
+  6 shows Glp1r-/- mice have a NORMAL cold-induced thermogenic response, and the authors
+  conclude endogenous GLP-1R signalling ''is not essential to regulate homeothermia''.
+  This model therefore represents a pharmacological capacity, not a demonstrated physiological
+  requirement.'
+- 'RELATED MODEL: gomodel:6ab067da00007403 ''Oxyntomodulin signaling in energy expenditure
+  (Human)'' places OXM-driven energy expenditure on GCGR, from peripheral/systemic
+  evidence (PMID:29680267, PMID:22421924). The two are compatible only if the routes
+  are kept distinct: peripheral GCGR for whole-body energy expenditure, central GLP1R
+  for iBAT heat generation as modelled here.'
+- 'SYMPATHETIC STEP NOT MODELLED AS AN ACTIVITY: ICV OXM increased electrophysiologically
+  recorded sympathetic nerve activity in a fascicle projecting to iBAT over 240 min
+  (Fig. 3B), but that recording identifies no gene product, so it cannot form an activity
+  unit. It is represented by the ''causally upstream of, positive effect'' edge from
+  GLP1R to the adrenergic unit. Note also that the SNA experiment was done in WT mice
+  only; the GLP1R dependence comes from Figs 4 and 5.'
+- 'TERM CHOICE: ''positive regulation of heat generation'' (GO:0031652) is used rather
+  than ''positive regulation of cold-induced thermogenesis'' (GO:0120162). GO:0106106
+  is defined as heat generation in response to cold ambient temperatures; these mice
+  were housed at 22 C with no cold challenge, and the cold response is intact in Glp1r-/-
+  (Fig. 6). GO:0120162 would assert the opposite of the paper''s conclusion.'
+- 'THREE SEPARATE EXPERIMENTS: the SNA recording (acute bolus, 240 min), the gene
+  expression panel (72 h infusion) and the temperature telemetry (6 day infusion)
+  are distinct experiments with different designs. The causal links between them are
+  the authors'' synthesis, not one chain measured in one animal.'
+- The species of the administered OXM peptide is not stated in PMID:22933116; the
+  enabler is represented as the mouse proglucagon oxyntomodulin chain UniProtKB:P55095-PRO_0000011275
+  (GLUC_MOUSE 53-89), which currently has no label in the Noctua entity store.
+- 'UCP1 EVIDENCE LIMIT: in PMID:22933116 Ucp1 was measured as mRNA only, and the authors
+  note the rise ''did not result in a detectable change in UCP-1 protein content''
+  (data not shown). The UCP1 activity unit here is therefore evidenced from PMID:23063128
+  (Fedorenko et al., Cell 2012; patch-clamp of brown-fat mitochondria), not from the
+  OXM paper.'
+activities:
+- id: gomodel:6b1222a200001906/6b1222a200001916
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:7738011
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: MGI:MGI:87939
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0015052
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000305
+      reference: PMID:7738011
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005886
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:7738011
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0071880
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000305
+        reference: PMID:22933116
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-8075-8625
+          date: '2026-12-15'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+      term: GO:0031652
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:7738011
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0012001
+    molecule: gomodel:6b1222a200001906/6b1222a200001921
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:7738011
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002407
+    downstream_activity: gomodel:6b1222a200001906/6b1222a200001922
+- id: gomodel:6b1222a200001906/6b1222a200001912
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:22933116
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: MGI:MGI:99571
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0044508
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000305
+      reference: PMID:22933116
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005886
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:22933116
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0031652
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:22933116
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002304
+    downstream_activity: gomodel:6b1222a200001906/6b1222a200001916
+- id: gomodel:6b1222a200001906/6b1222a200001907
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:22933116
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:P55095-PRO_0000011275
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0005179
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000305
+      reference: PMID:22933116
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005576
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:22933116
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0031652
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:22933116
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6b1222a200001906/6b1222a200001911
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:22933116
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6b1222a200001906/6b1222a200001912
+- id: gomodel:6b1222a200001906/6b1222a200001922
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:23063128
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: MGI:MGI:98894
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0017077
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:23063128
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005743
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:23063128
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-15'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8075-8625
+      date: '2026-12-15'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0031649
+molecules:
+- id: gomodel:6b1222a200001906/6b1222a200001911
+  term: MGI:MGI:99571
+- id: gomodel:6b1222a200001906/6b1222a200001921
+  term: CHEBI:72587
+objects:
+- id: GO:0005179
+  label: hormone activity
+  type: gocam:Object
+- id: UniProtKB:P55095-PRO_0000011275
+  type: gocam:Object
+- id: GO:0005576
+  label: extracellular region
+  type: gocam:Object
+- id: GO:0031652
+  label: positive regulation of heat generation
+  type: gocam:Object
+- id: MGI:MGI:99571
+  label: Glp1r Mmus
+  type: gocam:Object
+- id: GO:0044508
+  label: glucagon-like peptide 1 receptor activity
+  type: gocam:Object
+- id: GO:0005886
+  label: plasma membrane
+  type: gocam:Object
+- id: GO:0015052
+  label: beta3-adrenergic receptor activity
+  type: gocam:Object
+- id: MGI:MGI:87939
+  label: Adrb3 Mmus
+  type: gocam:Object
+- id: GO:0071880
+  label: adenylate cyclase-activating adrenergic receptor signaling pathway
+  type: gocam:Object
+- id: CHEBI:72587
+  label: (R)-noradrenaline(1+)
+  type: gocam:Object
+- id: GO:0017077
+  label: oxidative phosphorylation uncoupler activity
+  type: gocam:Object
+- id: MGI:MGI:98894
+  label: Ucp1 Mmus
+  type: gocam:Object
+- id: GO:0005743
+  label: mitochondrial inner membrane
+  type: gocam:Object
+- id: GO:0031649
+  label: heat generation
+  type: gocam:Object
+- id: ECO:0000315
+  label: mutant phenotype evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000305
+  label: curator inference used in manual assertion
+  type: gocam:Object
+- id: ECO:0000314
+  label: direct assay evidence used in manual assertion
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0002-8075-8625
+  date: '2026-12-15'
+  provided_by:
+  - http://geneontology.org
