@@ -1,0 +1,645 @@
+id: gomodel:6b2305aa00000025
+title: Selenocysteine incorporation (Human)
+taxon: NCBITaxon:9606
+status: development
+date_modified: '2026-12-17'
+comments:
+- 'Curated with GO AI HUB. Human selenocysteine incorporation pathway after Fig. 1
+  of PMID:32295391: Sec-tRNA(Sec) synthesis (SARS1, PSTK, SEPHS2, SEPSECS) and delivery
+  by EEFSEC, regulated by the SECISBP2 adaptor.'
+activities:
+- id: gomodel:6b2305aa00000025/6b2305aa00000072
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:35709277
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+      - https://www.uniprot.org
+    term: UniProtKB:Q96T21
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0060090
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:35709277
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0001514
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:35709277
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+      - https://www.uniprot.org
+    predicate: RO:0002233
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000074
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:35709277
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6b2305aa00000025/6b2305aa00000067
+- id: gomodel:6b2305aa00000025/6b2305aa00000041
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:43139035
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:Q8IV42
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0043915
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:43139035
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+      - https://www.uniprot.org
+    term: GO:0001717
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:43139035
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002233
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000026
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:43139035
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002234
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000027
+- id: gomodel:6b2305aa00000025/6b2305aa00000030
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:24095058
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:P49591
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0004828
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:34570399
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005829
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:26433229
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+      - https://www.uniprot.org
+    term: GO:0016260
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:24095058
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000032
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:24095058
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000033
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:24095058
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002234
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000026
+- id: gomodel:6b2305aa00000025/6b2305aa00000058
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:17142313
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:Q9HD40
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0098621
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:17142313
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0001717
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:17142313
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000028
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:17142313
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002234
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000029
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:17142313
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000027
+- id: gomodel:6b2305aa00000025/6b2305aa00000067
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:35709277
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+      - https://www.uniprot.org
+    term: UniProtKB:P57772
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0003746
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:35709277
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0001514
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:35709277
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002233
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000029
+- id: gomodel:6b2305aa00000025/6b2305aa00000048
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:15534230
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:Q99611
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0004756
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:108388
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005829
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:15534230
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0016260
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:15534230
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002234
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000028
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:MGI:108388
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-7299-6685
+        date: '2026-12-17'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-7299-6685
+      date: '2026-12-17'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6b2305aa00000025/6b2305aa00000050
+molecules:
+- id: gomodel:6b2305aa00000025/6b2305aa00000029
+  term: CHEBI:78573
+- id: gomodel:6b2305aa00000025/6b2305aa00000028
+  term: CHEBI:16144
+- id: gomodel:6b2305aa00000025/6b2305aa00000026
+  term: CHEBI:78533
+- id: gomodel:6b2305aa00000025/6b2305aa00000050
+  term: CHEBI:29317
+- id: gomodel:6b2305aa00000025/6b2305aa00000074
+  term: GO:0022627
+- id: gomodel:6b2305aa00000025/6b2305aa00000027
+  term: CHEBI:78551
+- id: gomodel:6b2305aa00000025/6b2305aa00000032
+  term: CHEBI:78442
+- id: gomodel:6b2305aa00000025/6b2305aa00000033
+  term: CHEBI:33384
+objects:
+- id: CHEBI:78533
+  label: 3'-(L-seryl)adenylyl(1-) group
+  type: gocam:Object
+- id: CHEBI:78551
+  label: 3'-(O-phosphonato-L-seryl)adenylyl(2-) group
+  type: gocam:Object
+- id: CHEBI:16144
+  label: selenophosphate
+  type: gocam:Object
+- id: CHEBI:78573
+  label: 3'-(L-selenocysteinyl)adenylyl(1-) group
+  type: gocam:Object
+- id: GO:0004828
+  label: serine-tRNA ligase activity
+  type: gocam:Object
+- id: UniProtKB:P49591
+  label: SARS1 Hsap
+  type: gocam:Object
+- id: CHEBI:78442
+  label: AMP 3'-end(1-) residue
+  type: gocam:Object
+- id: CHEBI:33384
+  label: L-serine zwitterion
+  type: gocam:Object
+- id: GO:0016260
+  label: L-selenocysteine biosynthetic process
+  type: gocam:Object
+- id: GO:0005829
+  label: cytosol
+  type: gocam:Object
+- id: ECO:0000314
+  label: direct assay evidence used in manual assertion
+  type: gocam:Object
+- id: GO:0043915
+  label: L-seryl-tRNA(Sec) kinase activity
+  type: gocam:Object
+- id: UniProtKB:Q8IV42
+  label: PSTK Hsap
+  type: gocam:Object
+- id: GO:0001717
+  label: conversion of seryl-tRNAsec to selenocys-tRNAsec
+  type: gocam:Object
+- id: GO:0004756
+  label: selenide, water dikinase activity
+  type: gocam:Object
+- id: UniProtKB:Q99611
+  label: SEPHS2 Hsap
+  type: gocam:Object
+- id: CHEBI:29317
+  label: selanide
+  type: gocam:Object
+- id: ECO:0000315
+  label: mutant phenotype evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000250
+  label: sequence similarity evidence used in manual assertion
+  type: gocam:Object
+- id: GO:0098621
+  label: O-phosphoseryl-tRNA(Sec) selenium transferase activity
+  type: gocam:Object
+- id: UniProtKB:Q9HD40
+  label: SEPSECS Hsap
+  type: gocam:Object
+- id: GO:0003746
+  label: translation elongation factor activity
+  type: gocam:Object
+- id: UniProtKB:P57772
+  label: EEFSEC Hsap
+  type: gocam:Object
+- id: GO:0001514
+  label: selenocysteine incorporation
+  type: gocam:Object
+- id: GO:0060090
+  label: molecular adaptor activity
+  type: gocam:Object
+- id: UniProtKB:Q96T21
+  label: SECISBP2 Hsap
+  type: gocam:Object
+- id: GO:0022627
+  label: cytosolic small ribosomal subunit
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0001-7299-6685
+  date: '2026-12-17'
+  provided_by:
+  - http://geneontology.org
+  - https://www.uniprot.org
