@@ -1,0 +1,117 @@
+id: gomodel:6b01078700000990
+title: enabled by ABCA9 Hsap
+taxon: NCBITaxon:6239
+additional_taxa:
+- NCBITaxon:9606
+status: development
+date_modified: '2026-12-08'
+activities:
+- id: gomodel:6b01078700000990/6b1222a200000998
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0006301
+      reference: PMID:457
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-2874-6934
+        date: '2026-12-08'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-2874-6934
+      date: '2026-12-08'
+      provided_by:
+      - http://geneontology.org
+    term: WB:WBGene00000099
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0120013
+- id: gomodel:6b01078700000990/6b01078700000996
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0006301
+      reference: PMID:457
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-2874-6934
+        date: '2026-12-01'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-2874-6934
+      date: '2026-12-01'
+      provided_by:
+      - http://geneontology.org
+    term: WB:WBGene00000099
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0120013
+- id: gomodel:6b01078700000990/6b01078700000991
+  enabled_by:
+    type: EnabledByProteinComplexAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-2874-6934
+      date: '2026-12-01'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0062151
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0016901
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-2874-6934
+      date: '2026-12-01'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0170037
+  causal_associations:
+  - type: CausalAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-2874-6934
+      date: '2026-12-01'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0019004
+    downstream_activity: gomodel:6b01078700000990/6b01078700000996
+molecules: []
+objects:
+- id: GO:0016901
+  label: oxidoreductase activity, acting on the CH-OH group of donors, quinone or
+    similar compound as acceptor
+  type: gocam:Object
+- id: GO:0062151
+  label: catalase complex
+  type: gocam:Object
+- id: UniProtKB:Q8IUA7
+  label: ABCA9 Hsap
+  type: gocam:Object
+- id: ECO:0006301
+  label: protein thermal shift assay evidence used in manual assertion
+  type: gocam:Object
+- id: GO:0170037
+  label: export from the mitochondrion
+  type: gocam:Object
+- id: GO:0120013
+  label: lipid transfer activity
+  type: gocam:Object
+- id: WB:WBGene00000099
+  label: air-2 Cele
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0002-2874-6934
+  date: '2026-12-08'
+  provided_by:
+  - http://geneontology.org
