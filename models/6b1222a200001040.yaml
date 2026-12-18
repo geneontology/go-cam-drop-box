@@ -1,0 +1,305 @@
+id: gomodel:6b1222a200001040
+title: Wnt/Ca2+ pathway via sec14l8-plcd4a in CE (zebrafish)
+taxon: NCBITaxon:7955
+status: development
+date_modified: '2026-12-09'
+comments:
+- Replaces ZFIN annotations to obsoleted GO:1901232 (regulation of convergent extension
+  involved in axis elongation) for sec14l8 (IGI, IMP) and plcd4a (IGI) from PMID:28463110;
+  see go-ontology#32986 and go-annotation#6715. sec14l8 is named sec14l3 in the paper.
+activities:
+- id: gomodel:6b1222a200001040/6b1222a200001043
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:28463110
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8151-7479
+      date: '2026-12-09'
+      provided_by:
+      - http://geneontology.org
+    term: ZFIN:ZDB-GENE-050208-654
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0004435
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:28463110
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8151-7479
+      date: '2026-12-09'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005886
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:28463110
+      with_objects:
+      - ZFIN:ZDB-GENE-060526-180
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8151-7479
+      date: '2026-12-09'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0007223
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000316
+        reference: PMID:28463110
+        with_objects:
+        - ZFIN:ZDB-GENE-060526-180
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-8151-7479
+          date: '2026-12-09'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+      term: GO:0060026
+      part_of:
+        type: BiologicalProcessAssociation
+        evidence:
+        - term: ECO:0000316
+          reference: PMID:28463110
+          with_objects:
+          - ZFIN:ZDB-GENE-060526-180
+          provenances:
+          - contributor:
+            - https://orcid.org/0000-0002-8151-7479
+            date: '2026-12-09'
+            provided_by:
+            - http://geneontology.org
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-8151-7479
+          date: '2026-12-09'
+          provided_by:
+          - http://geneontology.org
+        term: GO:0003401
+- id: gomodel:6b1222a200001040/6b1222a200001041
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:28463110
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8151-7479
+      date: '2026-12-09'
+      provided_by:
+      - http://geneontology.org
+    term: ZFIN:ZDB-GENE-060526-180
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0003925
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:28463110
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8151-7479
+      date: '2026-12-09'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0005886
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:28463110
+      with_objects:
+      - ZFIN:ZDB-GENO-171109-4
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8151-7479
+      date: '2026-12-09'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0007223
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000315
+        reference: PMID:28463110
+        with_objects:
+        - ZFIN:ZDB-GENO-171109-4
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-8151-7479
+          date: '2026-12-09'
+          provided_by:
+          - http://geneontology.org
+      - term: ECO:0000316
+        reference: PMID:28463110
+        with_objects:
+        - ZFIN:ZDB-GENE-050208-654
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-8151-7479
+          date: '2026-12-09'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+      term: GO:0060026
+      part_of:
+        type: BiologicalProcessAssociation
+        evidence:
+        - term: ECO:0000315
+          reference: PMID:28463110
+          with_objects:
+          - ZFIN:ZDB-GENO-171109-4
+          provenances:
+          - contributor:
+            - https://orcid.org/0000-0002-8151-7479
+            date: '2026-12-09'
+            provided_by:
+            - http://geneontology.org
+        - term: ECO:0000316
+          reference: PMID:28463110
+          with_objects:
+          - ZFIN:ZDB-GENE-050208-654
+          provenances:
+          - contributor:
+            - https://orcid.org/0000-0002-8151-7479
+            date: '2026-12-09'
+            provided_by:
+            - http://geneontology.org
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-8151-7479
+          date: '2026-12-09'
+          provided_by:
+          - http://geneontology.org
+        term: GO:0003401
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:28463110
+      with_objects:
+      - ZFIN:ZDB-GENE-050208-654
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    - term: ECO:0000353
+      reference: PMID:28463110
+      with_objects:
+      - ZFIN:ZDB-GENE-050208-654
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8151-7479
+        date: '2026-12-09'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-8151-7479
+      date: '2026-12-09'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6b1222a200001040/6b1222a200001043
+molecules: []
+objects:
+- id: GO:0003925
+  label: G protein activity
+  type: gocam:Object
+- id: ZFIN:ZDB-GENE-060526-180
+  label: sec14l8 Drer
+  type: gocam:Object
+- id: GO:0004435
+  label: phosphatidylinositol-4,5-bisphosphate phospholipase C activity
+  type: gocam:Object
+- id: ZFIN:ZDB-GENE-050208-654
+  label: plcd4a Drer
+  type: gocam:Object
+- id: GO:0005886
+  label: plasma membrane
+  type: gocam:Object
+- id: GO:0007223
+  label: Wnt signaling pathway, calcium modulating pathway
+  type: gocam:Object
+- id: GO:0060026
+  label: convergent extension
+  type: gocam:Object
+- id: GO:0003401
+  label: axis elongation
+  type: gocam:Object
+- id: ECO:0000314
+  label: direct assay evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000315
+  label: mutant phenotype evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000316
+  label: genetic interaction evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000353
+  label: physical interaction evidence used in manual assertion
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0002-8151-7479
+  date: '2026-12-09'
+  provided_by:
+  - http://geneontology.org
