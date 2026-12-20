@@ -1,0 +1,1717 @@
+id: gomodel:6b263b7a00000000
+title: Slt2 cell wall integrity pathway (S. cerevisiae)
+taxon: NCBITaxon:559292
+status: development
+date_modified: '2026-12-19'
+activities:
+- id: gomodel:6b263b7a00000000/6b263b7a00000083
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:17711850
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000006061
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0004708
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:12361575
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005737
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:8386320
+      with_objects:
+      - SGD:S000001072,SGD:S000005757
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0000196
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:17711850
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000086
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:17711850
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002304
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000092
+- id: gomodel:6b263b7a00000000/6b263b7a00000042
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:11726514
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000002898
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0004674
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:12221112
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005938
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:10567559
+      with_objects:
+      - SGD:S000005460
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0000196
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:11726514
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000045
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:10567559
+      with_objects:
+      - SGD:S000005460
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0012009
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000060
+- id: gomodel:6b263b7a00000000/6b263b7a00000067
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:11283616
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000003631
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0004709
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0007005
+      reference: PMID:14562095
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005737
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:1729597
+      with_objects:
+      - SGD:S000000201
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0000196
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:10625705
+      with_objects:
+      - SGD:S000005757
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002304
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000074
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:10625705
+      with_objects:
+      - SGD:S000006061
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002304
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000083
+- id: gomodel:6b263b7a00000000/6b263b7a00000001
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:11113201
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000005534
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0004888
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:9391108
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005886
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:9391108
+      with_objects:
+      - SGD:S000005227,SGD:S000005465
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0000196
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000353
+      reference: PMID:11113201
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000004
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:11113201
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000019
+- id: gomodel:6b263b7a00000000/6b263b7a00000110
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:9121433
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000006010
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0001228
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:12410835
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005634
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:10594829
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0060237
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:10594829
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000113
+- id: gomodel:6b263b7a00000000/6b263b7a00000010
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:11113201
+      with_objects:
+      - SGD:S000005534
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000004324
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0004888
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:10330137
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005886
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:10330137
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0000196
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000353
+      reference: PMID:11113201
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000013
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:11113201
+      with_objects:
+      - SGD:S000005534
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000019
+- id: gomodel:6b263b7a00000000/6b263b7a00000101
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:9121433
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000006010
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0001228
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:12410835
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005634
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:10594829
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0060237
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:10594829
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000104
+- id: gomodel:6b263b7a00000000/6b263b7a00000033
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:8621575
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000006369
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0043539
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:8195291
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0071944
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:8621575
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:1903139
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:8621575
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000036
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:8621575
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000060
+- id: gomodel:6b263b7a00000000/6b263b7a00000092
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:9111331
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000001072
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0004707
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:23924898
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005634
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:8386320
+      with_objects:
+      - SGD:S000005757,SGD:S000006061
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0000196
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:9111331
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000095
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:10523653
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002407
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000119
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:9111331
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000110
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:9111331
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000101
+- id: gomodel:6b263b7a00000000/6b263b7a00000074
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:17711850
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000005757
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0004708
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:12361575
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005737
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:8386320
+      with_objects:
+      - SGD:S000001072,SGD:S000006061
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0000196
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:17711850
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000077
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:17711850
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002304
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000092
+- id: gomodel:6b263b7a00000000/6b263b7a00000051
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:10567559
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000005460
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0004674
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:12221112
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005938
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:10567559
+      with_objects:
+      - SGD:S000002898
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0000196
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:10567559
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000054
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:10567559
+      with_objects:
+      - SGD:S000002898
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0012009
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000060
+- id: gomodel:6b263b7a00000000/6b263b7a00000028
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:8641285
+      with_objects:
+      - SGD:S000004363
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000003302
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005085
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:8641285
+      with_objects:
+      - SGD:S000004363
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0007264
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:8641285
+      with_objects:
+      - SGD:S000006369
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002304
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000033
+- id: gomodel:6b263b7a00000000/6b263b7a00000060
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:8207005
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000000201
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0004674
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:15643058
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0071944
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:1729597
+      with_objects:
+      - SGD:S000003631
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0000196
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:8621575
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0012001
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000146
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:1729597
+      with_objects:
+      - SGD:S000003631
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002304
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000067
+- id: gomodel:6b263b7a00000000/6b263b7a00000119
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:10523653
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000005734
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0033550
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:10523653
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005634
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:10523653
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:1903138
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:10523653
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000122
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:10523653
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002630
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000092
+- id: gomodel:6b263b7a00000000/6b263b7a00000019
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:8641285
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: SGD:S000004363
+  molecular_function:
+    type: MolecularFunctionAssociation
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005085
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:9348527
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0005938
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000316
+      reference: PMID:9545237
+      with_objects:
+      - SGD:S000001686
+      - SGD:S000001143
+      - SGD:S000004813
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    term: GO:0060237
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:8641285
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000022
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:12015967
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0012001
+    molecule: gomodel:6b263b7a00000000/6b263b7a00000144
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:8641285
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0001-6787-2901
+        date: '2026-12-19'
+        provided_by:
+        - http://www.yeastgenome.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0001-6787-2901
+      date: '2026-12-19'
+      provided_by:
+      - http://www.yeastgenome.org
+    predicate: RO:0002629
+    downstream_activity: gomodel:6b263b7a00000000/6b263b7a00000033
+molecules:
+- id: gomodel:6b263b7a00000000/6b263b7a00000022
+  term: SGD:S000006369
+- id: gomodel:6b263b7a00000000/6b263b7a00000086
+  term: SGD:S000001072
+- id: gomodel:6b263b7a00000000/6b263b7a00000146
+  term: CHEBI:57262
+- id: gomodel:6b263b7a00000000/6b263b7a00000113
+  term: SGD:S000003695
+- id: gomodel:6b263b7a00000000/6b263b7a00000004
+  term: SGD:S000004363
+- id: gomodel:6b263b7a00000000/6b263b7a00000144
+  term: CHEBI:58456
+- id: gomodel:6b263b7a00000000/6b263b7a00000013
+  term: SGD:S000004363
+- id: gomodel:6b263b7a00000000/6b263b7a00000036
+  term: SGD:S000000201
+- id: gomodel:6b263b7a00000000/6b263b7a00000104
+  term: SGD:S000003421
+- id: gomodel:6b263b7a00000000/6b263b7a00000095
+  term: SGD:S000006010
+- id: gomodel:6b263b7a00000000/6b263b7a00000077
+  term: SGD:S000001072
+- id: gomodel:6b263b7a00000000/6b263b7a00000122
+  term: SGD:S000001072
+- id: gomodel:6b263b7a00000000/6b263b7a00000054
+  term: SGD:S000000201
+- id: gomodel:6b263b7a00000000/6b263b7a00000045
+  term: SGD:S000000201
+objects:
+- id: GO:0004888
+  label: transmembrane signaling receptor activity
+  type: gocam:Object
+- id: SGD:S000005534
+  label: SLG1 Scer
+  type: gocam:Object
+- id: ECO:0000315
+  label: mutant phenotype evidence used in manual assertion
+  type: gocam:Object
+- id: SGD:S000004363
+  label: ROM2 Scer
+  type: gocam:Object
+- id: ECO:0000353
+  label: physical interaction evidence used in manual assertion
+  type: gocam:Object
+- id: GO:0000196
+  label: cell integrity MAPK cascade
+  type: gocam:Object
+- id: ECO:0000316
+  label: genetic interaction evidence used in manual assertion
+  type: gocam:Object
+- id: GO:0005886
+  label: plasma membrane
+  type: gocam:Object
+- id: ECO:0000314
+  label: direct assay evidence used in manual assertion
+  type: gocam:Object
+- id: SGD:S000004324
+  label: MID2 Scer
+  type: gocam:Object
+- id: GO:0005085
+  label: guanyl-nucleotide exchange factor activity
+  type: gocam:Object
+- id: SGD:S000006369
+  label: RHO1 Scer
+  type: gocam:Object
+- id: GO:0060237
+  label: regulation of fungal-type cell wall organization
+  type: gocam:Object
+- id: GO:0005938
+  label: cell cortex
+  type: gocam:Object
+- id: SGD:S000003302
+  label: ROM1 Scer
+  type: gocam:Object
+- id: GO:0007264
+  label: small GTPase-mediated signal transduction
+  type: gocam:Object
+- id: GO:0043539
+  label: protein serine/threonine kinase activator activity
+  type: gocam:Object
+- id: SGD:S000000201
+  label: PKC1 Scer
+  type: gocam:Object
+- id: GO:1903139
+  label: positive regulation of cell integrity MAPK cascade
+  type: gocam:Object
+- id: GO:0071944
+  label: cell periphery
+  type: gocam:Object
+- id: GO:0004674
+  label: protein serine/threonine kinase activity
+  type: gocam:Object
+- id: SGD:S000002898
+  label: PKH1 Scer
+  type: gocam:Object
+- id: SGD:S000005460
+  label: PKH2 Scer
+  type: gocam:Object
+- id: GO:0004709
+  label: MAP kinase kinase kinase activity
+  type: gocam:Object
+- id: SGD:S000003631
+  label: BCK1 Scer
+  type: gocam:Object
+- id: GO:0005737
+  label: cytoplasm
+  type: gocam:Object
+- id: ECO:0007005
+  label: high throughput direct assay evidence used in manual assertion
+  type: gocam:Object
+- id: GO:0004708
+  label: MAP kinase kinase activity
+  type: gocam:Object
+- id: SGD:S000005757
+  label: MKK1 Scer
+  type: gocam:Object
+- id: SGD:S000001072
+  label: SLT2 Scer
+  type: gocam:Object
+- id: SGD:S000006061
+  label: MKK2 Scer
+  type: gocam:Object
+- id: GO:0004707
+  label: MAP kinase activity
+  type: gocam:Object
+- id: SGD:S000006010
+  label: RLM1 Scer
+  type: gocam:Object
+- id: GO:0005634
+  label: nucleus
+  type: gocam:Object
+- id: GO:0001228
+  label: DNA-binding transcription activator activity, RNA polymerase II-specific
+  type: gocam:Object
+- id: SGD:S000003421
+  label: CRH1 Scer
+  type: gocam:Object
+- id: SGD:S000003695
+  label: HSP150 Scer
+  type: gocam:Object
+- id: GO:0033550
+  label: MAP kinase tyrosine phosphatase activity
+  type: gocam:Object
+- id: SGD:S000005734
+  label: PTP2 Scer
+  type: gocam:Object
+- id: GO:1903138
+  label: negative regulation of cell integrity MAPK cascade
+  type: gocam:Object
+- id: CHEBI:58456
+  label: 1-phosphatidyl-1D-myo-inositol 4,5-bisphosphate(5-)
+  type: gocam:Object
+- id: CHEBI:57262
+  label: 3-sn-phosphatidyl-L-serine(1-)
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0001-6787-2901
+  date: '2026-12-19'
+  provided_by:
+  - http://geneontology.org
+  - http://www.yeastgenome.org
