@@ -5,6 +5,11 @@ taxon: NCBITaxon:9606
 status: development
 date_modified: '2026-12-22'
 comments:
+- '2026-12-23 (curator rule: human evidence first): visual perception edges now IMP
+  from human disease papers read in full - RHO PMID:2137202, RBP3 PMID:19074801, RDH5
+  PMID:10369264, RDH11 PMID:24916380, RLBP1 PMID:9326942, RPE65 PMID:9326927, RDH12
+  PMID:26124963, LRAT PMID:11381255. RBP1 and RDH8 stay ISS (no human evidence for
+  visual perception).'
 - 'Draft built by claude4go for the curator, 2026-12-04. Human model; mouse/bovine
   evidence transferred by ISS. Supporting full-text papers: RLBP1 PMID:11301032, PMID:6350319;
   LRAT PMID:14684738; RBP1 location PMID:19180257; RBP3 location PMID:6350319, carrier
@@ -99,20 +104,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - UniProtKB:P02699
+      - term: ECO:0000315
+        reference: PMID:2137202
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
@@ -242,20 +245,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:97878
+      - term: ECO:0000315
+        reference: PMID:19074801
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
@@ -407,20 +408,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:1201412
+      - term: ECO:0000315
+        reference: PMID:10369264
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
@@ -733,20 +732,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:102581
+      - term: ECO:0000315
+        reference: PMID:24916380
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
@@ -1029,20 +1026,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:97930
+      - term: ECO:0000315
+        reference: PMID:9326942
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
@@ -1194,20 +1189,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:98001
+      - term: ECO:0000315
+        reference: PMID:9326927
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
@@ -1335,20 +1328,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:1925224
+      - term: ECO:0000315
+        reference: PMID:26124963
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
@@ -1476,20 +1467,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:1891259
+      - term: ECO:0000315
+        reference: PMID:11381255
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
@@ -1611,20 +1600,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:97878
+      - term: ECO:0000315
+        reference: PMID:19074801
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
