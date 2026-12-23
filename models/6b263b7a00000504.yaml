@@ -1,0 +1,490 @@
+id: gomodel:6b263b7a00000504
+title: ABCA4-mediated clearance of all-trans-retinal from rod photoreceptor discs_Visual
+  Perception (Human)
+taxon: NCBITaxon:9606
+status: development
+date_modified: '2026-12-22'
+comments:
+- 'Draft built by claude4go for the curator, 2026-12-22. Human model (D-rod). ABCA4
+  N-retinylidene-PE flippase (lumenal to cytoplasmic side of the rod disc membrane):
+  ISS from bovine ABCA4 (UniProtKB:F1MWM0; Quazi 2012 PMID:22735453). BP cellular
+  detoxification of aldehyde: ISS from mouse Abca4 (MGI:109424; Weng 1999 PMID:10412977,
+  Abca4-/- delayed all-trans-retinal clearance, A2-E in RPE). Visual perception: IMP
+  PMID:9054934 (Allikmets 1997, human ABCA4 mutations in Stargardt disease). ABCA4
+  provides input for RDH8 (N-retinylidene-PE dissociates to all-trans-retinal and
+  PE; no shared chemical). RDH8 unit as in Model A (gomodel:6b263b7a00000148). RDH12
+  removed 2026-12-22 (curator: no ABCA4 -> RDH12 evidence, so no edge). Cone version
+  (D-cone) not built.'
+activities:
+- id: gomodel:6b263b7a00000504/6b263b7a00000530
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:2685028
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:Q9NYR8
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0052650
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:2685028
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0120200
+    part_of:
+      type: CellTypeAssociation
+      evidence:
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - MGI:2685028
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-1522-9900
+          date: '2026-12-22'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+      term: CL:0000604
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:2685028
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0106434
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - MGI:2685028
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-1522-9900
+          date: '2026-12-22'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+      term: GO:0007601
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:2685028
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002234
+    molecule: gomodel:6b263b7a00000504/6b263b7a00000543
+- id: gomodel:6b263b7a00000504/6b263b7a00000505
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:F1MWM0
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    term: UniProtKB:P78363
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0140347
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:F1MWM0
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0120202
+    part_of:
+      type: CellTypeAssociation
+      evidence:
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - UniProtKB:F1MWM0
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-1522-9900
+          date: '2026-12-22'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+      term: CL:0000604
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:109424
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0110095
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000315
+        reference: PMID:9054934
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-1522-9900
+          date: '2026-12-22'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+      term: GO:0007601
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:F1MWM0
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002233
+    molecule: gomodel:6b263b7a00000504/6b263b7a00000508
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:F1MWM0
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002234
+    molecule: gomodel:6b263b7a00000504/6b263b7a00000514
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:109424
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    predicate: RO:0002413
+    downstream_activity: gomodel:6b263b7a00000504/6b263b7a00000530
+molecules:
+- id: gomodel:6b263b7a00000504/6b263b7a00000508
+  term: CHEBI:167884
+  located_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:F1MWM0
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0098576
+    part_of:
+      type: CellTypeAssociation
+      evidence:
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - UniProtKB:F1MWM0
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-1522-9900
+          date: '2026-12-22'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+      term: GO:0120202
+- id: gomodel:6b263b7a00000504/6b263b7a00000543
+  term: CHEBI:17336
+  located_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:2685028
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0120200
+    part_of:
+      type: CellTypeAssociation
+      evidence:
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - MGI:2685028
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-1522-9900
+          date: '2026-12-22'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+      term: CL:0000604
+- id: gomodel:6b263b7a00000504/6b263b7a00000514
+  term: CHEBI:167884
+  located_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:F1MWM0
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-12-22'
+      provided_by:
+      - http://geneontology.org
+    term: GO:0098562
+    part_of:
+      type: CellTypeAssociation
+      evidence:
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - UniProtKB:F1MWM0
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-1522-9900
+          date: '2026-12-22'
+          provided_by:
+          - http://geneontology.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-12-22'
+        provided_by:
+        - http://geneontology.org
+      term: GO:0120202
+objects:
+- id: GO:0140347
+  label: N-retinylidene-phosphatidylethanolamine flippase activity
+  type: gocam:Object
+- id: UniProtKB:P78363
+  label: ABCA4 Hsap
+  type: gocam:Object
+- id: ECO:0000250
+  label: sequence similarity evidence used in manual assertion
+  type: gocam:Object
+- id: CHEBI:167884
+  label: N-all-trans-retinylidenephosphatidylethanolamine(1-)
+  type: gocam:Object
+- id: GO:0098576
+  label: lumenal side of membrane
+  type: gocam:Object
+- id: GO:0120202
+  label: rod photoreceptor disc membrane
+  type: gocam:Object
+- id: GO:0098562
+  label: cytoplasmic side of membrane
+  type: gocam:Object
+- id: CL:0000604
+  label: retinal rod cell
+  type: gocam:Object
+- id: GO:0110095
+  label: cellular detoxification of aldehyde
+  type: gocam:Object
+- id: GO:0007601
+  label: visual perception
+  type: gocam:Object
+- id: GO:0052650
+  label: all-trans-retinol dehydrogenase (NADP+) activity
+  type: gocam:Object
+- id: UniProtKB:Q9NYR8
+  label: RDH8 Hsap
+  type: gocam:Object
+- id: GO:0120200
+  label: rod photoreceptor outer segment
+  type: gocam:Object
+- id: CHEBI:17336
+  label: all-trans-retinol
+  type: gocam:Object
+- id: GO:0106434
+  label: retinal isomerization
+  type: gocam:Object
+- id: ECO:0000315
+  label: mutant phenotype evidence used in manual assertion
+  type: gocam:Object
+provenances:
+- contributor:
+  - https://orcid.org/0000-0003-1522-9900
+  date: '2026-12-22'
+  provided_by:
+  - http://geneontology.org
+  - https://www.uniprot.org
