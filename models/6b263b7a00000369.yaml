@@ -5,6 +5,9 @@ taxon: NCBITaxon:9606
 status: development
 date_modified: '2026-12-22'
 comments:
+- '2026-12-23 (curator rule: human evidence first): visual perception edges now IMP
+  from human disease papers read in full - RBP4 PMID:23189188, LRAT PMID:11381255.
+  RBP1 stays ISS (no human disease).'
 - 'Draft built by claude4go for the curator, 2026-12-21. Human model, RBP4 -> STRA6
   -> RBP1 -> LRAT. RBP4 carrier: ISS from mouse Rbp4 (MGI:97879), Rbp4-/- mouse data
   PMID:10469643 (Quadro 1999). STRA6: IMP PMID:17255476 (Kawaguchi 2007, human STRA6
@@ -268,20 +271,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:97879
+      - term: ECO:0000315
+        reference: PMID:23189188
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
@@ -570,20 +571,18 @@ activities:
     part_of:
       type: BiologicalProcessAssociation
       evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:1891259
+      - term: ECO:0000315
+        reference: PMID:11381255
         provenances:
         - contributor:
           - https://orcid.org/0000-0003-1522-9900
-          date: '2026-12-21'
+          date: '2026-12-22'
           provided_by:
           - http://geneontology.org
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-1522-9900
-        date: '2026-12-21'
+        date: '2026-12-22'
         provided_by:
         - http://geneontology.org
       term: GO:0007601
